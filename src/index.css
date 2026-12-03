@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-digital: "Nunito", "Arial Rounded MT Bold", sans-serif;
+  --font-label: "Oswald", "Arial Narrow", sans-serif;
+  --color-coral: #c9847f;
+  --color-sage: #b4b7b0;
+  --color-ink: #1c1c1c;
+  --color-teal: #b5d0cc;
+  --color-teal-hover: #c7e0dc;
+  --color-screen: #f7f7f5;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-coral);
+  color: var(--color-ink);
+}
